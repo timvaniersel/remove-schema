@@ -41,7 +41,7 @@
     "katex": "^0.18.2",
     "postcss-selector-parser": "^7.1.7",
     "qs": "^6.16.1",
-    "serialize-javascript": "^7.1.2",
+    "serialize-javascript": "^7.1.5",
     "smol-toml": "^1.9.1"
   },
   "homepage": "https://plugin.nl/remove-schema",
